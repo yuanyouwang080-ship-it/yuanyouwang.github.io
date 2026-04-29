@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <title>个人优势 - 王梦涵</title>
+    <style>
+body {
+    font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #000;
+}
+
+/* Nav Bar - Center top of body */
+.nav-bar {
+    background: white;
+    border: 3px solid black;
+    border-radius: 50px;
+    padding: 10px 40px;
+    margin: 30px 0;
+    display: flex;
+    gap: 30px;
+    box-shadow: 6px 6px 0px black;
+    /* Removed sticky to avoid conflicts in a nested layout */
+}
+
+.nav-bar a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: 0.2s;
+}
+
+.nav-bar a:hover {
+    text-decoration: underline;
+}
+
+/* Main Container - Wraps everything below nav */
+.container {
+    width: 90%;
+    max-width: 900px;
+    background: white;
+    margin-bottom: 50px;
+    padding: 50px;
+    border: 3px solid black;
+    box-shadow: 15px 15px 0px rgba(0,0,0,0.1);
+    /* Allow nested containers to share space */
+    box-sizing: border-box; 
+}
+
+/* Section Header Style */
+h2 {
+    border-left: 12px solid #2d5a27;
+    padding-left: 20px;
+    margin-bottom: 40px;
+    margin-top: 50px; /* Space above h2 */
+    font-size: 1.8rem;
+    text-transform: uppercase;
+}
+
+/* Block Content Style */
+.block {
+    border: 3px solid black;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 30px;
+    background: #fff;
+    box-shadow: 8px 8px 0px #eee;
+}
+
+/* Utility Classes */
+.highlight-pink { background-color: #ff85c0; padding: 2px 10px; border: 2px solid black; }
+.highlight-blue { background-color: #69c0ff; padding: 2px 10px; border: 2px solid black; color: white; }
+.tag-year { background: black; color: white; padding: 4px 12px; border-radius: 8px; font-weight: bold; }
+
+/* Hero Section Styles - Force Side-by-Side */
+.hero {
+    display: flex;
+    justify-content: space-between; /* Text on left, Photo on right */
+    align-items: flex-start; /* Align top */
+    gap: 40px; /* Space between text and photo */
+    margin-bottom: 0px; /* Removed margin, now container takes space */
+}
+
+.hero-text {
+    flex: 1; /* Take remaining space */
+    max-width: 500px;
+    line-height: 1.6;
+}
+
+.hero-text h1 { font-size: 3.5rem; margin: 10px 0; line-height: 1.1; }
+
+.avatar-box {
+    width: 250px; /* Set fixed width for photo box */
+    border: 4px solid black;
+    border-radius: 30px;
+    padding: 10px;
+    background: #fff;
+    box-shadow: 10px 10px 0px #ff85c0;
+    flex-shrink: 0; /* Don't shrink photo */
+}
+
+/* Inner photo placeholder container from image 1 */
+.avatar-placeholder {
+    width: 100%;
+    height: 300px;
+    background: #e8f5e9;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #2d5a27;
+    text-align: center;
+    overflow: hidden; /* For images */
+}
+
+/* Media handling */
+.media-container {
+    margin-top: 15px;
+    border: 2px solid #eee;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #f9f9f9;
+}
+.activity-img { width: 100%; max-height: 300px; object-fit: cover; display: block; }
+.video-wrapper { position: relative; padding-bottom: 56.25%; height: 0; margin-top: 15px; }
+.video-wrapper iframe, .video-wrapper video { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border-radius: 8px; }
+
+ul { line-height: 1.8; margin-top: 15px; }
+li { margin-bottom: 10px; }
+</style>
+</head>
+<body>
+    
+<nav class="nav-bar">
+    <a href="index.html">首页</a>
+    <a href="experience.html">任职经历</a>
+    <a href="activities.html">校园活动</a>
+    <a href="awards.html">获奖情况</a>
+    <a href="skills.html">技能证书</a>
+    <a href="strengths.html">个人优势</a>
+</nav>
+
+    <div class="container">
+        <h2>💡 个人优势</h2>
+        <div class="block" style="border-left: 10px solid #ff85c0;">
+            <p>✅ <strong>具备良好的英文阅读与写作能力</strong></p>
+            <p>对翻译与跨文化表达有浓厚兴趣</p>
+            <div class="video-wrapper">
+                <video controls>
+                  <source src="译湘者.mp4" type="video/mp4">
+                  不支持播放。
+                </video>
+            </div>
+            <p style="font-size:0.9rem; color:#666; margin-top:10px;">视频：《译湘者》</p>
+        </div>
+        <div class="block" style="border-left: 10px solid #69c0ff;">
+            <p>✅ <strong>有校园媒体经验</strong></p>
+            <p>具备内容写作、编辑与信息整合能力</p>
+            <div class="video-wrapper">
+                <video controls>
+                  <source src="命运的饮料开始搅动了.mp4" type="video/mp4">
+                  不支持播放。
+                </video>
+            </div>
+            <p style="font-size:0.9rem; color:#666; margin-top:10px;">视频：《命运的饮料开始搅动了》</p>
+        </div>
+    </div>
+</body>
+</html>

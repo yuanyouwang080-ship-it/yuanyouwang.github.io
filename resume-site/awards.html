@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <title>获奖情况 - 王梦涵</title>
+    <style>
+body {
+    font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #000;
+}
+
+/* Nav Bar - Center top of body */
+.nav-bar {
+    background: white;
+    border: 3px solid black;
+    border-radius: 50px;
+    padding: 10px 40px;
+    margin: 30px 0;
+    display: flex;
+    gap: 30px;
+    box-shadow: 6px 6px 0px black;
+    /* Removed sticky to avoid conflicts in a nested layout */
+}
+
+.nav-bar a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: 0.2s;
+}
+
+.nav-bar a:hover {
+    text-decoration: underline;
+}
+
+/* Main Container - Wraps everything below nav */
+.container {
+    width: 90%;
+    max-width: 900px;
+    background: white;
+    margin-bottom: 50px;
+    padding: 50px;
+    border: 3px solid black;
+    box-shadow: 15px 15px 0px rgba(0,0,0,0.1);
+    /* Allow nested containers to share space */
+    box-sizing: border-box; 
+}
+
+/* Section Header Style */
+h2 {
+    border-left: 12px solid #2d5a27;
+    padding-left: 20px;
+    margin-bottom: 40px;
+    margin-top: 50px; /* Space above h2 */
+    font-size: 1.8rem;
+    text-transform: uppercase;
+}
+
+/* Block Content Style */
+.block {
+    border: 3px solid black;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 30px;
+    background: #fff;
+    box-shadow: 8px 8px 0px #eee;
+}
+
+/* Utility Classes */
+.highlight-pink { background-color: #ff85c0; padding: 2px 10px; border: 2px solid black; }
+.highlight-blue { background-color: #69c0ff; padding: 2px 10px; border: 2px solid black; color: white; }
+.tag-year { background: black; color: white; padding: 4px 12px; border-radius: 8px; font-weight: bold; }
+
+/* Hero Section Styles - Force Side-by-Side */
+.hero {
+    display: flex;
+    justify-content: space-between; /* Text on left, Photo on right */
+    align-items: flex-start; /* Align top */
+    gap: 40px; /* Space between text and photo */
+    margin-bottom: 0px; /* Removed margin, now container takes space */
+}
+
+.hero-text {
+    flex: 1; /* Take remaining space */
+    max-width: 500px;
+    line-height: 1.6;
+}
+
+.hero-text h1 { font-size: 3.5rem; margin: 10px 0; line-height: 1.1; }
+
+.avatar-box {
+    width: 250px; /* Set fixed width for photo box */
+    border: 4px solid black;
+    border-radius: 30px;
+    padding: 10px;
+    background: #fff;
+    box-shadow: 10px 10px 0px #ff85c0;
+    flex-shrink: 0; /* Don't shrink photo */
+}
+
+/* Inner photo placeholder container from image 1 */
+.avatar-placeholder {
+    width: 100%;
+    height: 300px;
+    background: #e8f5e9;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #2d5a27;
+    text-align: center;
+    overflow: hidden; /* For images */
+}
+
+/* Media handling */
+.media-container {
+    margin-top: 15px;
+    border: 2px solid #eee;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #f9f9f9;
+}
+.activity-img { width: 100%; max-height: 300px; object-fit: cover; display: block; }
+.video-wrapper { position: relative; padding-bottom: 56.25%; height: 0; margin-top: 15px; }
+.video-wrapper iframe, .video-wrapper video { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border-radius: 8px; }
+
+ul { line-height: 1.8; margin-top: 15px; }
+li { margin-bottom: 10px; }
+</style>
+</head>
+<body>
+    
+<nav class="nav-bar">
+    <a href="index.html">首页</a>
+    <a href="experience.html">任职经历</a>
+    <a href="activities.html">校园活动</a>
+    <a href="awards.html">获奖情况</a>
+    <a href="skills.html">技能证书</a>
+    <a href="strengths.html">个人优势</a>
+</nav>
+
+    <div class="container">
+        <h2>🏆 获奖情况</h2>
+        <div class="block">⭐ <strong>2025 年 12 月</strong>：获得国家励志奖学金</div>
+        <div class="block">⭐ <strong>2025 年 12 月</strong>：获得湖南师范大学学业奖学金综合三等奖学金</div>
+        <div class="block">⭐ <strong>2025 年 12 月</strong>：获得湖南师范大学“我的‘湘’学时光”短视频大赛校级一等奖</div>
+        <div class="block">⭐ <strong>2025 年 9 月</strong>：获得“外研社·国才杯”英语能力大赛笔译赛项校赛铜奖</div>
+        <div class="block">⭐ <strong>2025 年 6 月</strong>：获得省大学生思政研究性学习展示竞赛省级三等奖</div>
+        <div class="block">⭐ <strong>2024 年 11 月</strong>：获得外语学院大学生职业规划大赛优胜奖</div>
+    </div>
+</body>
+</html>
